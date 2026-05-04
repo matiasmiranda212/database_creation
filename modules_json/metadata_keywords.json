@@ -1,0 +1,35 @@
+{
+  "etat_initial": {
+    "description": "Etat initial du transitoire",
+    "keywords": [
+      "angv",
+      "rp",
+      "anrra"
+    ]
+  },
+  "palier": {
+    "description": "Palier de la centrale",
+    "keywords": [
+      "900",
+      "cpy",
+      "cp0",
+      "n4"
+    ]
+  },
+  "transitoire": {
+    "description": "Type de transitoire",
+    "keywords": [
+      "aprp",
+      "ptsf",
+      "aprp sans ismp"
+    ]
+  },
+  "critere_decouplage": {
+    "description": "Critere de decouplage",
+    "keywords": [
+      "evacuation de la puissance",
+      "decouvrement du coeur",
+      "maitrise de la reactivite"
+    ]
+  }
+}

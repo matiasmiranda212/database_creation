@@ -1,0 +1,10 @@
+pipeline:
+  name: generation_etude
+  version: "1.0"
+  description: "Generates donnees_etude.json by scanning OE folders"
+
+output:
+  folder: "template"
+  filename: "donnees_etude.json"
+
+keywords_config: "modules_json/metadata_keywords.json"
